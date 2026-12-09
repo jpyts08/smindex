@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite Peig & Green (2009) for the method."
+title: "smindex: Scaled Mass Index (SMI) of body condition in R"
+type: software
+authors:
+  - family-names: Tsai
+    given-names: Jeff
+license: MIT
+repository-code: "https://github.com/jpyts08/smindex"
+keywords:
+  - scaled mass index
+  - body condition
+  - standardised major axis
+  - allometry
+  - R
+references:
+  - type: article
+    authors:
+      - family-names: Peig
+        given-names: Jordi
+      - family-names: Green
+        given-names: Andy J.
+    title: "New perspectives for estimating body condition from mass/length data: the scaled mass index as an alternative method"
+    journal: "Oikos"
+    volume: 118
+    issue: 12
+    start: 1883
+    end: 1891
+    year: 2009
+    doi: "10.1111/j.1600-0706.2009.17643.x"
